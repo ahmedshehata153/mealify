@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- ^ google font link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- ^ fontawesome link -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- ^ main css link -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <!-- ^ media query css link -->
+    <link rel="stylesheet" href="./css/media.css" />
+  </head>
+  <body>
+    <div class="navbar">
+      <h2>Mealify</h2>
+      <ul>
+        <li>
+          <label for="delete"><i class="fa-solid fa-x"></i></label>
+          <input type="checkbox" id="delete" />
+        </li>
+        <li><a class="active" href="#homeSection">home</a></li>
+        <li><a href="#chefSection">chefs</a></li>
+        <li><a href="#gallerySection">gallery</a></li>
+        <li><a href="#contactSection">contact</a></li>
+      </ul>
+      <div class="switch-box">
+        <input type="checkbox" id="menu" />
+        <label for="menu"><i class="fa-solid fa-bars"></i></label>
+        <input type="checkbox" id="check" />
+        <label for="check"><i class="fa-solid fa-moon"></i></label>
+        <label for="check"><i class="fa-regular fa-sun"></i></label>
+      </div>
+    </div>
+    <!-- ^ home section -->
+    <div class="home" id="homeSection">
+      <div class="container">
+        <div class="content">
+          <h1>Enjoy Your Healthy Delicious Food</h1>
+          <p>
+            Sed autem laudantium dolores. Voluptatem itaque ea consequatur
+            eveniet. Eum quas beatae cumque eum quaerat.
+          </p>
+          <div class="button">
+            <a>book <span>a</span> table</a>
+            <a
+              ><span> <i class="fa-solid fa-play"></i></span
+              ><span>Watch a Video</span>
+            </a>
+          </div>
+        </div>
+        <div class="image">
+          <img alt="dish" src="./img/hero-img.png" />
+        </div>
+      </div>
+    </div>
+
+    <!-- ^ chef section -->
+    <div class="chef" id="chefSection">
+      <div class="container">
+        <div class="title">
+          <h2>chefs</h2>
+          <p>our <span>professional</span> chefs</p>
+        </div>
+        <div class="all-cards">
+          <div class="card">
+            <div class="picture">
+              <img alt="Walter White" src="./img/chefs-1.jpg" />
+            </div>
+            <div class="text">
+              <svg
+                width="100%"
+                height="100%"
+                id="svg"
+                viewBox="0 0 1440 390"
+                xmlns="http://www.w3.org/2000/svg"
+                class="transition duration-300 ease-in-out delay-150"
+              >
+                <style>
+                  .path-0 {
+                    animation: pathAnim-0 4s;
+                    animation-timing-function: linear;
+                    animation-iteration-count: infinite;
+                  }
+                  @keyframes pathAnim-0 {
+                    0% {
+                      d: path(
+                        "M 0,400 L 0,150 C 86.46428571428572,166.57142857142856 172.92857142857144,183.14285714285714 309,199 C 445.07142857142856,214.85714285714286 630.7500000000001,230 763,209 C 895.2499999999999,188 974.0714285714284,130.85714285714286 1078,115 C 1181.9285714285716,99.14285714285714 1310.9642857142858,124.57142857142857 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    25% {
+                      d: path(
+                        "M 0,400 L 0,150 C 134.17857142857142,180.64285714285714 268.35714285714283,211.28571428571428 374,199 C 479.64285714285717,186.71428571428572 556.75,131.5 667,114 C 777.25,96.5 920.6428571428571,116.71428571428572 1055,129 C 1189.357142857143,141.28571428571428 1314.6785714285716,145.64285714285714 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    50% {
+                      d: path(
+                        "M 0,400 L 0,150 C 83.28571428571428,120.46428571428572 166.57142857142856,90.92857142857143 303,102 C 439.42857142857144,113.07142857142857 629,164.75 767,191 C 905,217.25 991.4285714285713,218.07142857142858 1095,207 C 1198.5714285714287,195.92857142857142 1319.2857142857142,172.96428571428572 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    75% {
+                      d: path(
+                        "M 0,400 L 0,150 C 156.17857142857144,171.07142857142856 312.3571428571429,192.14285714285714 424,181 C 535.6428571428571,169.85714285714286 602.7500000000001,126.5 694,128 C 785.2499999999999,129.5 900.6428571428571,175.85714285714286 1029,187 C 1157.357142857143,198.14285714285714 1298.6785714285716,174.07142857142856 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    100% {
+                      d: path(
+                        "M 0,400 L 0,150 C 86.46428571428572,166.57142857142856 172.92857142857144,183.14285714285714 309,199 C 445.07142857142856,214.85714285714286 630.7500000000001,230 763,209 C 895.2499999999999,188 974.0714285714284,130.85714285714286 1078,115 C 1181.9285714285716,99.14285714285714 1310.9642857142858,124.57142857142857 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                  }
+                </style>
+                <path
+                  d="M 0,400 L 0,150 C 86.46428571428572,166.57142857142856 172.92857142857144,183.14285714285714 309,199 C 445.07142857142856,214.85714285714286 630.7500000000001,230 763,209 C 895.2499999999999,188 974.0714285714284,130.85714285714286 1078,115 C 1181.9285714285716,99.14285714285714 1310.9642857142858,124.57142857142857 1440,150 L 1440,400 L 0,400 Z"
+                  stroke="none"
+                  stroke-width="0"
+                  fill="var(--card-color)"
+                  fill-opacity="1"
+                  class="transition-all duration-300 ease-in-out delay-150 path-0"
+                ></path>
+              </svg>
+              <h2>Walter White</h2>
+              <span>Master Chef</span>
+              <p>
+                Velit aut quia fugit et et. Dolorum ea voluptate vel tempore
+                tenetur ipsa quae aut. Ipsum exercitationem iure minima enim
+                corporis et voluptate.
+              </p>
+            </div>
+            <div class="over-lay">
+              <a href=""><i class="fa-brands fa-twitter"></i></a>
+              <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+              <a href=""><i class="fa-brands fa-instagram"></i></a>
+              <a href=""><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="picture">
+              <img alt="Sarah Jhonson" src="./img/chefs-2.jpg" />
+            </div>
+            <div class="text">
+              <svg
+                width="100%"
+                height="100%"
+                id="svg"
+                viewBox="0 0 1440 390"
+                xmlns="http://www.w3.org/2000/svg"
+                class="transition duration-300 ease-in-out delay-150"
+              >
+                <style>
+                  .path-0 {
+                    animation: pathAnim-0 4s;
+                    animation-timing-function: linear;
+                    animation-iteration-count: infinite;
+                  }
+                  @keyframes pathAnim-0 {
+                    0% {
+                      d: path(
+                        "M 0,400 L 0,150 C 86.46428571428572,166.57142857142856 172.92857142857144,183.14285714285714 309,199 C 445.07142857142856,214.85714285714286 630.7500000000001,230 763,209 C 895.2499999999999,188 974.0714285714284,130.85714285714286 1078,115 C 1181.9285714285716,99.14285714285714 1310.9642857142858,124.57142857142857 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    25% {
+                      d: path(
+                        "M 0,400 L 0,150 C 134.17857142857142,180.64285714285714 268.35714285714283,211.28571428571428 374,199 C 479.64285714285717,186.71428571428572 556.75,131.5 667,114 C 777.25,96.5 920.6428571428571,116.71428571428572 1055,129 C 1189.357142857143,141.28571428571428 1314.6785714285716,145.64285714285714 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    50% {
+                      d: path(
+                        "M 0,400 L 0,150 C 83.28571428571428,120.46428571428572 166.57142857142856,90.92857142857143 303,102 C 439.42857142857144,113.07142857142857 629,164.75 767,191 C 905,217.25 991.4285714285713,218.07142857142858 1095,207 C 1198.5714285714287,195.92857142857142 1319.2857142857142,172.96428571428572 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    75% {
+                      d: path(
+                        "M 0,400 L 0,150 C 156.17857142857144,171.07142857142856 312.3571428571429,192.14285714285714 424,181 C 535.6428571428571,169.85714285714286 602.7500000000001,126.5 694,128 C 785.2499999999999,129.5 900.6428571428571,175.85714285714286 1029,187 C 1157.357142857143,198.14285714285714 1298.6785714285716,174.07142857142856 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    100% {
+                      d: path(
+                        "M 0,400 L 0,150 C 86.46428571428572,166.57142857142856 172.92857142857144,183.14285714285714 309,199 C 445.07142857142856,214.85714285714286 630.7500000000001,230 763,209 C 895.2499999999999,188 974.0714285714284,130.85714285714286 1078,115 C 1181.9285714285716,99.14285714285714 1310.9642857142858,124.57142857142857 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                  }
+                </style>
+                <path
+                  d="M 0,400 L 0,150 C 86.46428571428572,166.57142857142856 172.92857142857144,183.14285714285714 309,199 C 445.07142857142856,214.85714285714286 630.7500000000001,230 763,209 C 895.2499999999999,188 974.0714285714284,130.85714285714286 1078,115 C 1181.9285714285716,99.14285714285714 1310.9642857142858,124.57142857142857 1440,150 L 1440,400 L 0,400 Z"
+                  stroke="none"
+                  stroke-width="0"
+                  fill="var(--card-color)"
+                  fill-opacity="1"
+                  class="transition-all duration-300 ease-in-out delay-150 path-0"
+                ></path>
+              </svg>
+              <h2>Sarah Jhonson</h2>
+              <span>Patissier</span>
+              <p>
+                Quo esse repellendus quia id. Est eum et accusantium pariatur
+                fugit nihil minima suscipit corporis. Voluptate sed quas
+                reiciendis animi neque sapiente.
+              </p>
+            </div>
+            <div class="over-lay">
+              <a href=""><i class="fa-brands fa-twitter"></i></a>
+              <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+              <a href=""><i class="fa-brands fa-instagram"></i></a>
+              <a href=""><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="picture">
+              <img alt="William Anderson" src="./img/chefs-3.jpg" />
+            </div>
+            <div class="text">
+              <svg
+                width="100%"
+                height="100%"
+                id="svg"
+                viewBox="0 0 1440 390"
+                xmlns="http://www.w3.org/2000/svg"
+                class="transition duration-300 ease-in-out delay-150"
+              >
+                <style>
+                  .path-0 {
+                    animation: pathAnim-0 4s;
+                    animation-timing-function: linear;
+                    animation-iteration-count: infinite;
+                  }
+                  @keyframes pathAnim-0 {
+                    0% {
+                      d: path(
+                        "M 0,400 L 0,150 C 86.46428571428572,166.57142857142856 172.92857142857144,183.14285714285714 309,199 C 445.07142857142856,214.85714285714286 630.7500000000001,230 763,209 C 895.2499999999999,188 974.0714285714284,130.85714285714286 1078,115 C 1181.9285714285716,99.14285714285714 1310.9642857142858,124.57142857142857 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    25% {
+                      d: path(
+                        "M 0,400 L 0,150 C 134.17857142857142,180.64285714285714 268.35714285714283,211.28571428571428 374,199 C 479.64285714285717,186.71428571428572 556.75,131.5 667,114 C 777.25,96.5 920.6428571428571,116.71428571428572 1055,129 C 1189.357142857143,141.28571428571428 1314.6785714285716,145.64285714285714 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    50% {
+                      d: path(
+                        "M 0,400 L 0,150 C 83.28571428571428,120.46428571428572 166.57142857142856,90.92857142857143 303,102 C 439.42857142857144,113.07142857142857 629,164.75 767,191 C 905,217.25 991.4285714285713,218.07142857142858 1095,207 C 1198.5714285714287,195.92857142857142 1319.2857142857142,172.96428571428572 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    75% {
+                      d: path(
+                        "M 0,400 L 0,150 C 156.17857142857144,171.07142857142856 312.3571428571429,192.14285714285714 424,181 C 535.6428571428571,169.85714285714286 602.7500000000001,126.5 694,128 C 785.2499999999999,129.5 900.6428571428571,175.85714285714286 1029,187 C 1157.357142857143,198.14285714285714 1298.6785714285716,174.07142857142856 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                    100% {
+                      d: path(
+                        "M 0,400 L 0,150 C 86.46428571428572,166.57142857142856 172.92857142857144,183.14285714285714 309,199 C 445.07142857142856,214.85714285714286 630.7500000000001,230 763,209 C 895.2499999999999,188 974.0714285714284,130.85714285714286 1078,115 C 1181.9285714285716,99.14285714285714 1310.9642857142858,124.57142857142857 1440,150 L 1440,400 L 0,400 Z"
+                      );
+                    }
+                  }
+                </style>
+                <path
+                  d="M 0,400 L 0,150 C 86.46428571428572,166.57142857142856 172.92857142857144,183.14285714285714 309,199 C 445.07142857142856,214.85714285714286 630.7500000000001,230 763,209 C 895.2499999999999,188 974.0714285714284,130.85714285714286 1078,115 C 1181.9285714285716,99.14285714285714 1310.9642857142858,124.57142857142857 1440,150 L 1440,400 L 0,400 Z"
+                  stroke="none"
+                  stroke-width="0"
+                  fill="var(--card-color)"
+                  fill-opacity="1"
+                  class="transition-all duration-300 ease-in-out delay-150 path-0"
+                ></path>
+              </svg>
+              <h2>William Anderson</h2>
+              <span>cook</span>
+              <p>
+                Vero omnis enim consequatur. Voluptas consectetur unde qui
+                molestiae deserunt. Voluptates enim aut architecto porro
+                aspernatur molestiae modi.
+              </p>
+            </div>
+            <div class="over-lay">
+              <a href=""><i class="fa-brands fa-twitter"></i></a>
+              <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+              <a href=""><i class="fa-brands fa-instagram"></i></a>
+              <a href=""><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ^ gallary section -->
+    <div class="gallery" id="gallerySection">
+      <div class="container">
+        <div class="title">
+          <h2>gallery</h2>
+          <p>Check <span>Our Gallery</span></p>
+        </div>
+        <div class="boxes">
+          <div class="box">
+            <img alt="meal-1" src="./img/meal-1.jpg" />
+            <div class="lay-over">
+              <h4>Pizza</h4>
+              <span>Hawaiian pizza with ham and pineapple</span>
+            </div>
+          </div>
+          <div class="box">
+            <img alt="meal-2" src="./img/meal-2.jpg" />
+            <div class="lay-over">
+              <h4>Pizza</h4>
+              <span>Hawaiian pizza with ham and pineapple</span>
+            </div>
+          </div>
+          <div class="box">
+            <img alt="meal-3" src="./img/meal-3.jpg" />
+            <div class="lay-over">
+              <h4>Pizza</h4>
+              <span>Hawaiian pizza with ham and pineapple</span>
+            </div>
+          </div>
+          <div class="box">
+            <img alt="meal-4" src="./img/meal-4.jpg" />
+            <div class="lay-over">
+              <h4>Pizza</h4>
+              <span>Hawaiian pizza with ham and pineapple</span>
+            </div>
+          </div>
+          <div class="box">
+            <img alt="meal-5" src="./img/meal-5.jpg" />
+            <div class="lay-over">
+              <h4>Pizza</h4>
+              <span>Hawaiian pizza with ham and pineapple</span>
+            </div>
+          </div>
+          <div class="box">
+            <img alt="meal-6" src="./img/meal-6.jpg" />
+            <div class="lay-over">
+              <h4>Pizza</h4>
+              <span>Hawaiian pizza with ham and pineapple</span>
+            </div>
+          </div>
+          <div class="box">
+            <img alt="meal-7" src="./img/meal-7.jpg" />
+            <div class="lay-over">
+              <h4>Pizza</h4>
+              <span>Hawaiian pizza with ham and pineapple</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ^ contact section -->
+    <div class="contact" id="contactSection">
+      <div class="container">
+        <div class="title">
+          <h2>contact</h2>
+          <p>Need Help ?<span>Contact Us</span></p>
+        </div>
+        <div class="footer">
+          <p>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d423284.0442105547!2d-118.74139674995791!3d34.02060844702067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c75ddc27da13%3A0xe22fdf6f254608f4!2sLos%20Angeles%2C%20CA%2C%20USA!5e0!3m2!1sen!2seg!4v1730054231268!5m2!1sen!2seg"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </p>
+          <ul>
+            <li>
+              <span> <i class="fa-regular fa-map"></i></span>
+              <div class="content">
+                <h4>Our Address</h4>
+                <span>A108 Adam Street, New York, NY 535022</span>
+              </div>
+            </li>
+            <li>
+              <span> <i class="fa-regular fa-map"></i></span>
+              <div class="content">
+                <h4>Call Us</h4>
+                <span>+1 5589 55488 55</span>
+              </div>
+            </li>
+            <li>
+              <span> <i class="fa-regular fa-map"></i></span>
+              <div class="content">
+                <h4>Email Us</h4>
+                <span>contact@example.com</span>
+              </div>
+            </li>
+            <li>
+              <span> <i class="fa-regular fa-map"></i></span>
+              <div class="content">
+                <h4>Opening Hours</h4>
+                <span
+                  ><span class="day">Mon-Sat</span>: 11AM - 23PM;
+                  <span class="day">Sunday </span>: Closed</span
+                >
+              </div>
+            </li>
+          </ul>
+          <form>
+            <input
+              type="text"
+              placeholder="Your Name"
+              name="username"
+              required
+              autocomplete="off"
+            />
+            <input
+              type="email"
+              placeholder="Your Email"
+              name="email"
+              required
+              autocomplete="off"
+            />
+            <input
+              type="text"
+              placeholder="Subject"
+              name="subject"
+              autocomplete="off"
+            />
+            <textarea placeholder="Message" name="message"></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!-- ^ footer -->
+    <div class="Footer">
+      <div class="container">
+        <div class="col-1">
+          <div>
+            <img alt="" src="./img/favicon.png" />
+            <h2>mealify</h2>
+          </div>
+          <p>
+            Mealify is a restaurant landing page that offers a delicious dining
+            experience to its customers.
+          </p>
+          <h2 class="social">Social Media</h2>
+          <ul>
+            <li>
+              <a href=""><i class="fa-brands fa-twitter"></i></a>
+            </li>
+            <li>
+              <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            </li>
+            <li>
+              <a href=""><i class="fa-brands fa-instagram"></i></a>
+            </li>
+            <li>
+              <a href=""><i class="fa-brands fa-linkedin"></i></a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-2">
+          <h2>Subscribe our Newsletter</h2>
+          <p>
+            Don't miss out on our latest menu updates and exclusive offers -
+            join our newsletter today and stay up-to-date with all things
+            Mealify!
+          </p>
+          <form>
+            <input
+              type="email"
+              name="email"
+              placeholder="Enter Your Email"
+              required
+              autocomplete="off"
+              title="Enter Your Email"
+            />
+            <button type="submit">
+              <i class="fa-solid fa-envelope"></i> Subscribe
+            </button>
+          </form>
+          <h2>Quick Links</h2>
+          <ul>
+            <li><i class="fa-solid fa-arrow-right"></i> <span>Menu</span></li>
+            <li><i class="fa-solid fa-arrow-right"></i> <span>promo</span></li>
+            <li>
+              <i class="fa-solid fa-arrow-right"></i> <span> about us</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-arrow-right"></i> <span> Contact</span>
+            </li>
+            <li><i class="fa-solid fa-arrow-right"></i> <span>promo</span></li>
+            <li>
+              <i class="fa-solid fa-arrow-right"></i> <span>Our Partners</span>
+            </li>
+          </ul>
+        </div>
+        <div class="col-3">
+          <h2>Get in Touch</h2>
+          <ul>
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>A108 Adam Street,New York,NY53222</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i
+              ><span>hamoda22@gmail.com</span>
+            </li>
+            <li><i class="fa-solid fa-phone"></i><span>01150963543</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
